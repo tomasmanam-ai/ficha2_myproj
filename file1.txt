@@ -1,4 +1,4 @@
-Este é o exemplo de um ficheiro file1
+Eliminei a primeira linha, fiz alterações no ficheiro 1
 
 
 
